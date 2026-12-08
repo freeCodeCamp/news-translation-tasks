@@ -561,7 +561,7 @@ Connect with me on Twitter for more updates and discussions. If you have any que
 [52]: https://developer.mozilla.org/en-US/docs/Learn/Server-side/Django/Introduction
 [53]: https://www.geeksforgeeks.org/python-introduction-to-web-development-using-flask/
 [54]: https://spring.io/projects/spring-boot
-[55]: https://gin-gonic.com/docs/introduction/
+[55]: https://gin-gonic.com/en/docs/introduction/
 [56]: https://www.geeksforgeeks.org/what-is-mysql/
 [57]: https://www.postgresql.org/about/
 [58]: https://www.simplilearn.com/tutorials/sql-tutorial/what-is-sqlite
