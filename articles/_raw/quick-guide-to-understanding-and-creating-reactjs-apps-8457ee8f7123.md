@@ -292,7 +292,7 @@ The **render()** function for this component is pretty straightforward and simpl
 
 **ReactJS:** Refer to [https://reactjs.org/][5] to understand the concepts of ReactJS. The documentation is very good.
 
-**React Bootstrap:** Refer to [https://react-bootstrap.github.io/getting-started/introduction/][6] to understand how to use React Bootstrap
+**React Bootstrap:** Refer to [https://react-bootstrap.github.io/docs/getting-started/introduction/][6] to understand how to use React Bootstrap
 
 **axios:** Refer to [https://www.npmjs.com/package/axios][7] to know more about how to use axios library to make HTTP requests
 
@@ -323,7 +323,7 @@ My Website: [https://adityasridhar.com/][10]
 [3]: https://aditya-sridhar.github.io/simple-reactjs-app
 [4]: https://github.com/facebook/create-react-app
 [5]: https://reactjs.org/
-[6]: https://react-bootstrap.github.io/getting-started/introduction/
+[6]: https://react-bootstrap.github.io/docs/getting-started/introduction/
 [7]: https://www.npmjs.com/package/axios
 [8]: https://www.linkedin.com/in/aditya1811/
 [9]: https://twitter.com/adityasridhar18
